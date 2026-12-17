@@ -24,7 +24,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026030601;
+$plugin->version   = 2026030602;
+$plugin->release   = 2026030602;
 $plugin->requires  = 2022041200;
 $plugin->component = 'tool_lcbackupcoursestep';
 
@@ -32,4 +33,4 @@ $plugin->dependencies = [
     'tool_lifecycle' => 2023050201,
 ];
 
-$plugin->supported = [401, 405];
+$plugin->supported = [401, 503];
